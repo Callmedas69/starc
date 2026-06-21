@@ -1,0 +1,75 @@
+[
+  {
+    "name": "Arc Docs",
+    "category": "Core",
+    "description": "The official Arc documentation. Reference for chain details, RPC endpoints, and core concepts.",
+    "whyItMatters": "Your source of truth for how Arc works. Start here when anything is unclear.",
+    "url": "https://docs.arc.io",
+    "featured": true
+  },
+  {
+    "name": "Arc Explorer",
+    "category": "Core",
+    "description": "Block explorer for the Arc testnet. Search transactions, addresses, and deployed contracts.",
+    "whyItMatters": "Confirms your deployment actually landed onchain, proof your project shipped.",
+    "url": "https://testnet.arcscan.app"
+  },
+  {
+    "name": "Arc Faucet",
+    "category": "Core",
+    "description": "Circle's testnet faucet that dispenses testnet USDC to your wallet so you can pay for deployment gas.",
+    "whyItMatters": "No funds, no deployment. The faucet unblocks your first build in seconds.",
+    "url": "https://faucet.circle.com",
+    "featured": true
+  },
+  {
+    "name": "App Kit",
+    "category": "Development",
+    "description": "Circle's all-in-one SDK (@circle-fin/app-kit) for cross-chain USDC flows on Arc: Bridge, Swap, Send, and Unified Balance behind one interface.",
+    "whyItMatters": "Skip low-level CCTP/Gateway plumbing. One type-safe SDK for moving USDC across chains.",
+    "url": "https://docs.arc.io/app-kit"
+  },
+  {
+    "name": "Sample Applications",
+    "category": "Development",
+    "description": "Arc's open-source example apps. Clone a working project, see real patterns, and adapt it.",
+    "whyItMatters": "The fastest path to your first deployment. Start from working code, not a blank file.",
+    "url": "https://docs.arc.io/arc/references/sample-applications",
+    "featured": true
+  },
+  {
+    "name": "ERC-8004 Registry",
+    "category": "Identity",
+    "description": "The agent identity, reputation, and validation registries. Register an agent (ERC-721) and make it discoverable on Arc.",
+    "whyItMatters": "Identity is how agents find and trust each other, the foundation of agent apps.",
+    "url": "https://docs.arc.io/arc/tutorials/register-your-first-ai-agent"
+  },
+  {
+    "name": "Agentic Economy",
+    "category": "Identity",
+    "description": "Arc's agentic economy overview: how onchain identity (ERC-8004) and job settlement (ERC-8183) fit together for AI agents.",
+    "whyItMatters": "See how the agent standards combine before you model your own identity build.",
+    "url": "https://docs.arc.io/build/agentic-economy"
+  },
+  {
+    "name": "ERC-8183 Resources",
+    "category": "Commerce",
+    "description": "Create an ERC-8183 job on Arc: escrow, deliverables, and evaluator-attested settlement.",
+    "whyItMatters": "Lets agents transact safely. Essential for any machine-to-machine commerce build.",
+    "url": "https://docs.arc.io/arc/tutorials/create-your-first-erc-8183-job"
+  },
+  {
+    "name": "x402 Docs",
+    "category": "Payments",
+    "description": "Documentation for x402, the machine-native HTTP-402 payment protocol for paid requests.",
+    "whyItMatters": "How machines pay machines. The basis for monetized APIs and agent economies.",
+    "url": "https://x402.org"
+  },
+  {
+    "name": "Circle Wallet",
+    "category": "Payments",
+    "description": "USDC wallet and settlement layer used with x402 for stable, machine-native payments.",
+    "whyItMatters": "Provides the stable settlement rail that makes autonomous payments practical.",
+    "url": "https://developers.circle.com/wallets"
+  }
+]
