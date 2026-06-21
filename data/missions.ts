@@ -95,11 +95,13 @@ export const missions: Mission[] = [
       "Review ERC-8004 (Identity)",
       "Review ERC-8183 (Commerce)",
       "Review x402 + Circle Wallet (Payments)",
+      "Wire Arc into your AI coding tool (MCP + Circle skills)",
       "Browse the Tools directory",
     ],
     verify: "You have chosen one area to explore next.",
     reward: "Ecosystem Navigator",
     nextId: null,
+    guideSlug: "build-with-ai-tools",
   },
 ];
 

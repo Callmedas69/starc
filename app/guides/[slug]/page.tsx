@@ -72,10 +72,9 @@ export default async function GuidePage({
           </Link>
         ) : (
           <div className="flex flex-col items-start gap-3 rounded-[var(--radius-md)] border border-border bg-surface p-5">
-            <p className="font-semibold">That&apos;s the last core guide.</p>
+            <p className="font-semibold">That&apos;s the last guide.</p>
             <p className="text-small text-muted">
-              You have the full picture: identity, commerce, and payments. Put
-              it to work.
+              You have the full picture. Put it to work.
             </p>
             <LinkButton href="/start-here">
               Back to your missions <ArrowRight size={16} />

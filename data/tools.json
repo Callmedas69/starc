@@ -71,5 +71,19 @@
     "description": "USDC wallet and settlement layer used with x402 for stable, machine-native payments.",
     "whyItMatters": "Provides the stable settlement rail that makes autonomous payments practical.",
     "url": "https://developers.circle.com/wallets"
+  },
+  {
+    "name": "Arc MCP Server",
+    "category": "Development",
+    "description": "Connect your AI coding tool (Claude Code, Cursor, Copilot) to live Arc docs over MCP. No auth.",
+    "whyItMatters": "Your agent answers Arc questions from current docs instead of stale training data.",
+    "url": "https://docs.arc.io/ai/mcp"
+  },
+  {
+    "name": "Circle Skills",
+    "category": "Development",
+    "description": "Open-source AI skills (use-arc, pay-via-agent-wallet, agent wallets) for building on Arc with AI tools.",
+    "whyItMatters": "The real rails for shipping an agent that deploys and transacts in USDC.",
+    "url": "https://docs.arc.io/ai/skills"
   }
 ]

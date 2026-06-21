@@ -29,6 +29,7 @@ const ORDER = [
   "erc-8004-explained",
   "erc-8183-explained",
   "x402-circle-wallet",
+  "build-with-ai-tools",
 ];
 
 export function getGuideSlugs(): string[] {
