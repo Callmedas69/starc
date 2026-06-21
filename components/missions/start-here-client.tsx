@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowRight, RotateCcw, Trophy } from "lucide-react";
+import { ArrowRight, RotateCcw, Rocket, Trophy } from "lucide-react";
 import { Card } from "@/components/ui/card";
 import { ProgressBar } from "@/components/ui/progress-bar";
 import { Button, LinkButton } from "@/components/ui/button";
@@ -22,6 +22,9 @@ export function StartHereClient() {
 
   const next = p.currentMission?.nextId ? getMission(p.currentMission.nextId) : null;
   const allDone = p.currentMission === null;
+  // The first deploy is the activation milestone. Celebrate it the moment it lands,
+  // while the only remaining mission is the ecosystem expansion.
+  const shipped = !allDone && p.stateOf("deploy-first-project") === "completed";
 
   return (
     <div className="grid grid-cols-1 gap-8 lg:grid-cols-[300px_1fr]">
@@ -83,6 +86,23 @@ export function StartHereClient() {
           </Card>
         ) : (
           <>
+            {shipped && (
+              <Card className="flex flex-col items-start gap-3 border-success/40 bg-success/5">
+                <div className="flex items-center gap-2">
+                  <Rocket size={20} className="text-success" />
+                  <h2 className="text-h4 font-bold">You shipped on Arc</h2>
+                </div>
+                <p className="text-muted">
+                  Your first deploy is live. That is the milestone most builders
+                  never reach. One mission left: explore the ecosystem and pick
+                  what to build next.
+                </p>
+                <LinkButton href="/tools" variant="secondary">
+                  Browse the tools <ArrowRight size={16} />
+                </LinkButton>
+              </Card>
+            )}
+
             <CurrentMissionCard
               mission={p.currentMission!}
               state={p.stateOf(p.currentMission!.id)}

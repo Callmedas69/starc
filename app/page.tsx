@@ -35,7 +35,8 @@ export default function HomePage() {
             <div className="max-w-xl">
               <h2 className="text-h2 font-bold">Start with the guides</h2>
               <p className="mt-2 text-muted">
-                Each guide ends by telling you exactly what to do next.
+                The first two get you to a live deploy. Everything after is
+                depth for once you have shipped.
               </p>
             </div>
             <LinkButton href="/guides" variant="ghost" className="hidden sm:inline-flex">
